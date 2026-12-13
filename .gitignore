@@ -1,0 +1,7 @@
+# Never commit an installer, a license key, or logs from a real office
+*.exe
+*.msi
+*.log
+*license*
+*License*
+*.key
